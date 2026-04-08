@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link> href=""
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello, HTML!</h1>
+
+  <iframe id="meuIframe" src="https://cideralwar.netlify.app"></iframe>
+
+  <script>
+    const iframe = document.getElementById("meuIframe");
+
+    iframe.addEventListener("click", () => {
+      if (iframe.requestFullscreen) {
+        iframe.requestFullscreen();
+      } else if (iframe.webkitRequestFullscreen) { // Safari
+        iframe.webkitRequestFullscreen();
+      } else if (iframe.msRequestFullscreen) { // IE/Edge antigo
+        iframe.msRequestFullscreen();
+      }
+    });
+  </script>
+</body>
+</html>
